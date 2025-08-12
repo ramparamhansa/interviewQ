@@ -1,0 +1,97 @@
+
+Hello <Name>, thank you for joining. My name is Ram, and I'm a Senior Specialist in DevOps at Synechron. We're looking for a senior DevOps/SRE engineer for one of our esteemed clients. I've reviewed your profile and I'm impressed with your experience in Cloud and DevOps. This role is a great opportunity for someone with experience in either or all of the major cloud providers—AWS, Azure, or GCP—along with Kubernetes (EKS, AKS, or OpenShift) for deploying, monitoring, and troubleshooting applications. We're also looking for someone who can work with Infrastructure as Code (IaC) tools like Terraform and has strong scripting skills.
+
+Before we dive into the technical questions, I'd love to hear a bit more about your career journey. Could you please walk me through your experience in the DevOps domain, starting with your most recent role?
+
+Part 1: Experience and Behavioral Questions
+These questions are designed to get a sense of the candidate's real-world experience and problem-solving skills.
+
+Q1. Major Accomplishments & Learnings
+Tell me about the last major production issue you had to fix, or a significant project you delivered.
+
+What was the issue/project?
+
+What was your role in resolving/delivering it?
+
+What was the root cause of the issue?
+
+What was the response time and how did you measure it against your team's Service Level Objectives (SLOs) or Service Level Indicators (SLIs)?
+
+What was the key learning or takeaway from this experience?
+
+Follow-up Questions:
+
+How does your team use an Error Budget?
+
+Can you explain the difference between SLA, SLO, and SLI in your own words?
+
+What does a "blameless post-mortem" mean to you, and have you been involved in one?
+
+Q2. Troubleshooting Scenario
+An application running in the cloud has been performing very slowly for some users during peak business hours for the last few days. How would you troubleshoot this issue from top to bottom?
+
+Expected Answer: Look for a structured approach. Start with monitoring/observability tools (dashboards, logs, metrics), check for resource utilization (CPU, memory), database performance, network latency, and application logs. Dig into specific services or tiers.
+
+Q3. Resiliency and Disaster Recovery
+Can you describe your experience with reliability and resiliency testing?
+
+How have you designed or configured a high-availability cluster or application?
+
+What are the key considerations when choosing between an Active-Active vs. an Active-Passive setup?
+
+How would you set up a Disaster Recovery (DR) solution using a cloud provider? Can you describe the components and strategy?
+
+Have you ever performed a DR drill? What did that process look like?
+
+Part 2: Hands-on Technical Questions
+These are practical, scenario-based questions to assess the candidate's core technical skills.
+
+Q4. Linux and Scripting
+
+Prompt: Write a shell script to find and delete log files in a directory that are either older than n days or larger than n MB. The script should accept the directory path, the number of days, and the size in MB as command-line arguments.
+
+Notes: This tests scripting logic, command-line utility knowledge (find, rm), and understanding of conditional logic.
+
+Q5. Docker and Kubernetes Deployment
+
+Prompt: Given a GitHub repository for a React application, please walk me through how you would create a Dockerfile to containerize it and then deploy it to a Kubernetes cluster.
+
+GitHub Repo: https://dev.azure.com/rkpdevtestlab/myDevTestLab/_git/myDevTestLab
+
+Notes: This assesses the candidate's knowledge of multi-stage Docker builds for React apps, Dockerfile best practices, and the Kubernetes deployment manifest (Deployment, Service, etc.). Ask them to describe the YAML files they would use.
+
+Q6. Monitoring and Alerting
+
+You have a three-tier web application (Web/App/DB). What are the key system and application metrics you would collect to identify the cause of slowness?
+
+How would you set up alerts based on these metrics? Provide a specific example of an alert rule and the tools you would use (e.g., Prometheus/Grafana, Datadog, etc.).
+
+What's the difference between black-box and white-box monitoring? Give an example of each.
+
+Part 3: Cloud and Terraform Questions
+These questions are more specific to the cloud and IaC parts of the role.
+
+Q7. Cloud Infrastructure (AWS/Azure/GCP)
+
+Explain the concept of a Virtual Private Cloud (VPC) and how you would set one up for a production environment to ensure security and high availability.
+
+How would you secure a public-facing web application in the cloud? What specific services or configurations would you use (e.g., Security Groups, Network ACLs, WAF, etc.)?
+
+Describe your experience with a managed database service like Amazon RDS, Azure SQL Database, or Google Cloud SQL. What are the benefits of using a managed service over self-hosting a database on an EC2/VM instance?
+
+Q8. Terraform
+
+Explain the role of a Terraform state file. Why is it important, and what are the best practices for managing it, especially in a team environment?
+
+Describe how you would structure a Terraform project for a multi-environment (dev, stage, prod) application. What is the purpose of Terraform modules in this context?
+
+A team member just applied a Terraform plan that deleted a critical S3 bucket by mistake. What steps would you take to recover and prevent this from happening again?
+
+Ask candidate to write a terraform module to create Random resources in any cloud of his/her choice. 
+
+Outro
+Thank you so much for your time and for sharing your experience. Do you have any questions for me about the role, the team, or the company?
+
+...
+
+Thank you again, have a great rest of your day!
