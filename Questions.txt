@@ -48,13 +48,13 @@ These are practical, scenario-based questions to assess the candidate's core tec
 
 Q4. Linux and Scripting
 
-Prompt: Write a shell script to find and delete log files in a directory that are either older than n days or larger than n MB. The script should accept the directory path, the number of days, and the size in MB as command-line arguments.
+Question: Write a shell script to find and delete log files in a directory that are either older than n days or larger than n MB. The script should accept the directory path, the number of days, and the size in MB as command-line arguments.
 
 Notes: This tests scripting logic, command-line utility knowledge (find, rm), and understanding of conditional logic.
 
 Q5. Docker and Kubernetes Deployment
 
-Prompt: Given a GitHub repository for a React application, please walk me through how you would create a Dockerfile to containerize it and then deploy it to a Kubernetes cluster.
+Question: Given a GitHub repository for a React application, please walk me through how you would create a Dockerfile to containerize it and then deploy it to a Kubernetes cluster.
 
 GitHub Repo: https://dev.azure.com/rkpdevtestlab/myDevTestLab/_git/myDevTestLab
 
